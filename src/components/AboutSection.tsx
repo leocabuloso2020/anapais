@@ -26,7 +26,7 @@ const AboutSection: React.FC = () => {
               Ana Cláudia Pais
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Com 12 anos de experiência, Ana Cláudia Pais lidera um escritório
+              Com 13 anos de experiência, Ana Cláudia Pais lidera um escritório
               dedicado a transformar sonhos em realidade arquitetônica. Atendemos
               em Belo Horizonte e remotamente, levando nossa paixão por design e
               soluções inteligentes a clientes em todo o Brasil.
@@ -61,7 +61,7 @@ const AboutSection: React.FC = () => {
               Anderson Andrade
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Arquiteto formado há 10 anos pela PUC Minas, Anderson é apaixonado por transformar espaços em lugares que traduzem histórias, emoções e estilos de vida. Ao longo dessa trajetória, desenvolveu projetos que unem estética, funcionalidade e identidade — sempre com o propósito de criar ambientes que acolham e inspirem.
+              Arquiteto formado há 11 anos pela PUC Minas, Anderson é apaixonado por transformar espaços em lugares que traduzem histórias, emoções e estilos de vida. Ao longo dessa trajetória, desenvolveu projetos que unem estética, funcionalidade e identidade — sempre com o propósito de criar ambientes que acolham e inspirem.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               Acredito que a arquitetura vai muito além de paredes e medidas: ela é sobre sentir-se bem em cada detalhe. Meu trabalho é compreender o que cada cliente realmente deseja e transformar essa visão em um projeto único, equilibrando técnica, conforto e beleza.
