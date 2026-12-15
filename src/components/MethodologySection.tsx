@@ -32,7 +32,7 @@ const MethodologySection: React.FC = () => {
           vidas e criar espaços que inspiram.
         </p>
       </div>
-      <div className={`relative w-full aspect-[5/3] overflow-hidden shadow-xl ${inView ? "animate-fade-in-from-right" : "opacity-0 translate-x-12"}`}>
+      <div className={`relative w-[94%] sm:w-[90%] md:w-[84%] mx-auto aspect-[5/3] overflow-hidden shadow-xl ${inView ? "animate-fade-in-from-right" : "opacity-0 translate-x-12"}`}>
         <ImageCarousel images={carouselImages} altText="Projetos de arquitetura" />
       </div>
     </section>
