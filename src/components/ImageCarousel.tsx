@@ -26,13 +26,13 @@ const ImageCarousel: React.FC<ImageCarouselProps> = ({ images, altText }) => {
         loop: true, // Garante que o carrossel irá repetir as imagens
       }}
     >
-      <CarouselContent className="h-full"> {/* Adicionado h-full aqui */}
+      <CarouselContent className="-ml-0 h-full">
         {images.map((imageSrc, index) => (
-          <CarouselItem key={index} className="h-full"> {/* Adicionado h-full aqui */}
+          <CarouselItem key={index} className="pl-0 h-full">
             <img
               src={imageSrc}
               alt={`${altText} ${index + 1}`}
-              className="w-full h-full object-cover rounded-lg"
+              className="w-full h-full object-contain block"
             />
           </CarouselItem>
         ))}
