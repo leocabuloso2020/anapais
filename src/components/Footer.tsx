@@ -44,8 +44,8 @@ const Footer: React.FC = () => {
             </li>
             <li className="flex items-center">
               <Mail className="h-5 w-5 mr-2 text-brand-color" />
-              <a href="mailto:contato@anapaisarq.com.br" className="hover:text-brand-color transition-colors">
-                contato@anapaisarq.com.br
+              <a href="mailto:anapaisarquitetura@gmail.com" className="hover:text-brand-color transition-colors">
+                anapaisarquitetura@gmail.com
               </a>
             </li>
             <li className="flex items-center">
@@ -71,7 +71,7 @@ const Footer: React.FC = () => {
               <Instagram className="h-6 w-6" />
             </a>
             <a
-              href="https://www.facebook.com/profile.php?id=61578676634206"
+              href="https://www.facebook.com/share/18mqM3xkyK/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"

@@ -12,6 +12,7 @@ const MobileNav: React.FC = () => {
     // { href: "#portfolio", label: "Portfólio" }, // Removido
     // { href: "#faq", label: "FAQ" }, // Removido
     { href: "#contact", label: "Contato" },
+    { href: "#projects", label: "Projetos" },
   ];
 
   return (

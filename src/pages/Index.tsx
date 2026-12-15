@@ -34,6 +34,11 @@ const Index: React.FC = () => {
                   Contato
                 </a>
               </li>
+              <li>
+                <a href="#projects" className="text-muted-foreground hover:text-brand-color font-medium transition-colors">
+                  Projetos
+                </a>
+              </li>
             </ul>
           </nav>
 
@@ -49,7 +54,7 @@ const Index: React.FC = () => {
               <Instagram className="h-6 w-6" />
             </a>
             <a
-              href="https://www.facebook.com/profile.php?id=61578676634206"
+              href="https://www.facebook.com/share/18mqM3xkyK/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
@@ -75,7 +80,7 @@ const Index: React.FC = () => {
       <div id="about"> {/* Removido scroll-snap-align-start */}
         <AboutSection />
       </div>
-      <div> {/* Removido scroll-snap-align-start */}
+      <div id="projects" className="scroll-mt-20"> {/* Galeria de fotos (menu Projetos) */}
         <MethodologySection />
       </div>
       <div> {/* Removido scroll-snap-align-start */}
