@@ -21,18 +21,18 @@ const ImageCarousel: React.FC<ImageCarouselProps> = ({ images, altText }) => {
   return (
     <Carousel
       plugins={[plugin.current]} // Aplica o plugin de autoplay
-      className="w-full h-full relative" // Adicionado 'relative' para garantir o posicionamento correto das setas
+      className="w-full relative" // Adicionado 'relative' para garantir o posicionamento correto das setas
       opts={{
         loop: true, // Garante que o carrossel irá repetir as imagens
       }}
     >
-      <CarouselContent className="-ml-0 h-full">
+      <CarouselContent className="-ml-0">
         {images.map((imageSrc, index) => (
-          <CarouselItem key={index} className="pl-0 h-full">
+          <CarouselItem key={index} className="pl-0">
             <img
               src={imageSrc}
               alt={`${altText} ${index + 1}`}
-              className="w-full h-full object-contain block"
+              className="w-full h-auto block"
             />
           </CarouselItem>
         ))}
